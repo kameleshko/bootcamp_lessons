@@ -1,1 +1,3 @@
 Some text
+NEW text
+NEW text
